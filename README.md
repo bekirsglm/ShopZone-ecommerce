@@ -1,17 +1,64 @@
-# React + Vite
+# 🛍️ ShopZone E-commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ShopZone, modern bir **React tabanlı alışveriş uygulamasıdır** ve online ürün listeleme, ürün detayları ve kullanıcı etkileşimleri gibi tipik e-ticaret özelliklerini içerir.
 
-Currently, two official plugins are available:
+## 🚀 Proje Özeti
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Bu proje, gerçek e-ticaret akışlarına yakın bir frontend uygulaması deneyimi oluşturmak amacıyla geliştirilmiştir.  
+Component bazlı mimari, modern tasarım, responsive layout ve API veri akışı odaklıdır.
 
-## React Compiler
+## 🧩 Özellikler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Dinamik ürün listeleme
+- Ürün detay sayfaları
+- Responsive & mobil uyumlu tasarım
+- REST API veri çekme
+- Clean ve ölçeklenebilir frontend mimarisi
+- TailwindCSS ile modern UI
 
-## Expanding the ESLint configuration
+## 🛠️ Kullanılan Teknolojiler
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# ShopZone-ecommerce
+- React (JavaScript)
+- Vite
+- TailwindCSS
+- React Router DOM
+- REST API
+
+---
+
+## 🧠 Teknik Detaylar
+
+- Component tabanlı mimari ile tekrar kullanılabilir UI
+- Sayfa ve UI organizasyonu ile okunabilir yapı
+- Dinamik veri çekme ve ürün gösterim akışı
+- Responsive gridler ve mobil uyumlu layout
+- Clean code prensipleri
+
+---
+
+## 📁 Proje Yapısı (Özet)
+src/
+├── components/ # Tekrar kullanılabilir UI bileşenleri
+├── pages/ # Sayfa komponentleri (Home, Product, Cart, vb.)
+├── services/ # API işlemleri
+├── styles/ # Özel stil tanımları
+├── App.jsx
+└── main.jsx
+
+
+---
+
+## ▶️ Kurulum & Çalıştırma
+
+### Projeyi kendi bilgisiyarınızda çalıştırmak için:
+
+git clone https://github.com/bekirsglm/ShopZone-ecommerce
+cd ShopZone-ecommerce
+npm install
+npm run dev
+
+# EKRAN GÖRÜNTÜSÜ
+
+![EkranKayd2026-01-11131435-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/139d20e9-ac07-4b6d-bd84-578fd6ea2466)
+
+
